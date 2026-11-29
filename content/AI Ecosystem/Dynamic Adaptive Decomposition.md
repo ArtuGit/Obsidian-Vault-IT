@@ -2,7 +2,7 @@
 
 **Dynamic adaptive decomposition** is a task-decomposition strategy where the agent starts with only a **high-level goal**, investigates, and **generates or reorders subtasks based on what it discovers**. The plan isn't fixed at design time. It's rebuilt at runtime as findings come in.
 
-Its opposite is the **fixed sequential pipeline** ([[Model-Driven Decision-Making|prompt chaining]]): predetermined steps run in order, each consuming the previous step's output, and the sequence never changes based on what the steps find.
+Its opposite is the **fixed sequential pipeline** ([[Fixed Sequential Pipelines (Prompt Chaining)|prompt chaining]]): predetermined steps run in order, each consuming the previous step's output, and the sequence never changes based on what the steps find.
 
 ## Why the exam tests this
 
@@ -45,6 +45,36 @@ In a multi-agent setup this usually looks like a coordinator spawning [[Explore 
 
 **Contrast showing why a fixed pipeline fails here:** a fixed pipeline that finds a deleted function used across many files **cannot add a step** to check those callers.
 
+## Practice scenario: undocumented block, limited budget
+
+>[!QUESTION] Scenario
+> An agent must raise functional coverage on a 30,000-line SystemVerilog block. Nobody has documented the block or its coverage model. The coverage report lists 1,800 bins that no test has hit, and an unknown number of them are unreachable by design. The agent has two weeks of simulation-farm time, not enough to attempt every bin.
+
+**Recognise the pattern.** The hardware and simulation details are scenario dressing. The question tests task decomposition. Three unknowns are the signal: an undocumented block, an unknown coverage model, and an unknown number of unreachable bins. Together they mean **the full scope is unknown at the start**, which is the lesson's condition for dynamic adaptive decomposition. "Not enough budget to attempt every bin" also rules out an exhaustive fixed sweep.
+
+**Shape of the correct answer**, mapped to the lesson's loop:
+
+| Lesson step | In this scenario |
+|---|---|
+| Map the structure | Understand the block's structure and its coverage model. Separate bins that look unreachable from reachable ones. |
+| Identify high-impact areas, write a prioritised plan from the map | Rank the high-impact reachable bins and write a prioritised plan. |
+| Start work, discover dependencies, reprioritise | Bins found unreachable are dropped. Bins that turn out to depend on others are reordered. |
+| Keep adapting | The plan keeps changing as new findings come in, until the budget runs out. |
+
+**Likely distractors and why they're wrong:**
+
+| Distractor | Why it's wrong |
+|---|---|
+| A predefined fixed sequence, e.g. iterate through all 1,800 bins in report order | Fixed pipeline for an open-ended investigation. It can't respond to findings and wastes effort on irrelevant data. |
+| Spread the budget evenly across all bins, including possibly unreachable ones | No map and no prioritisation. Effort goes to bins that may never be hit. |
+| Use a bigger model or a bigger context window | Doesn't change the decomposition pattern. The lesson asks you to match the pattern to the task's characteristics. |
+
+**Accepted trade-off.** Dynamic decomposition is less predictable: runtime and cost vary with what the agent discovers. That's acceptable here, because a fixed plan can't handle unknown scope. The limited budget is the reason prioritisation matters.
+
+**Grounding note.** Lesson 1.6 doesn't discuss budgets or coverage metrics directly. The closest point is its "identify high-impact areas" step, which directs limited effort to the most important work. The budget reasoning here extends that step. It isn't stated in the lesson.
+
+>[!TIP] Limited budget + unknown scope → map, prioritise, adapt. Never sweep everything.
+
 >[!WARNING] Exam traps
 > 1. **Dynamic decomposition for a structured task** with known steps (e.g. a multi-file code review). Adaptive plans are less predictable and harder to debug. Pick the fixed pipeline.
 > 2. **Fixed pipeline for open-ended investigation.** It can't respond to unexpected findings. Hard-coded investigation steps tend to either miss the real problem or waste effort on irrelevant data.
@@ -56,10 +86,11 @@ In a multi-agent setup this usually looks like a coordinator spawning [[Explore 
 ## Related
 
 - [[Model-Driven Decision-Making]]
+- [[Fixed Sequential Pipelines (Prompt Chaining)]]
 - [[Explore Subagent]]
 - [[Claude Certified Architect (Foundations)]]
 
 ## Sources
 
-- [1.6 Task Decomposition Strategies — AI Cert Guides](https://aicertguides.com/learn/1-agentic-architecture/1-6-task-decomposition) (checked 2026-11-24; re-check after the 7 Dec 2026 exam update)
+- [1.6 Task Decomposition Strategies — AI Cert Guides](https://aicertguides.com/learn/1-agentic-architecture/1-6-task-decomposition) (checked 2026-11-29; re-check after the 7 Dec 2026 exam update)
 - [claude-architect-exam-guide — exam-preparation-guide.md (GitHub)](https://github.com/daronyondem/claude-architect-exam-guide/blob/main/exam-preparation-guide.md)

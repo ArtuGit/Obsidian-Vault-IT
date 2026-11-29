@@ -33,6 +33,8 @@ This is a study hub for the **Claude Certified Architect – Foundations** exam 
 
 - [[Model-Driven Decision-Making]] — model-driven decisions vs. a hardcoded decision tree, prompt chaining vs. dynamic adaptive decomposition
 - [[Dynamic Adaptive Decomposition]] — goal → investigate → generate/reorder subtasks at runtime; when it beats a fixed pipeline, exam traps
+- [[Fixed Sequential Pipelines (Prompt Chaining)]] — predetermined steps, each consuming the previous output; when it fits, attention dilution and the per-item + integration multi-pass fix
+- [[Attention Dilution]] — too many items in one pass → uneven depth; per-item passes + integration pass, why bigger model/context/prompt isn't the fix
 - [[Explore Subagent]] — Claude Code's built-in read-only search subagent, and the general subagent/Task-tool vocabulary
 
 ### Domain 3 — Prompt Engineering & Structured Output

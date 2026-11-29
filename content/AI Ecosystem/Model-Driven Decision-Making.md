@@ -31,6 +31,7 @@ Dynamic adaptive decomposition is usually what's happening when a coordinator sp
 ## Related
 
 - [[Dynamic Adaptive Decomposition]]
+- [[Fixed Sequential Pipelines (Prompt Chaining)]]
 - [[Explore Subagent]]
 - [[Confidence-Based Routing]]
 - [[Claude Certified Architect (Foundations)]]
