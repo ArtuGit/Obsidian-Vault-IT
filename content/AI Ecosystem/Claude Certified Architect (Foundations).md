@@ -6,11 +6,18 @@ This is a study hub for the **Claude Certified Architect – Foundations** exam 
 
 ## Exam facts
 
+> [!info] Current exam guide version
+> **Version 1.1 · effective November 2026 · exam code CCAR-F**
+> *Checked against Anthropic's official exam guide: 2026-11-30.*
+>
+> - v1.1 is a **registration, identification and support** update only. Domains, task statements, format and scoring are unchanged from v1.0 (July 2026).
+> - CCAR-F is **not** part of the 7 December 2026 content update. That update covers CCAO-F, CCDV-F and CCAR-P (moving to 70 items / 60 scored, with new domain weights) plus the new CCDV-P. The same CCAR-F guide applies before and after 7 December.
+
 - Anthropic's first official technical certification, launched March 12, 2026.
 - Tests practical judgment across **Claude Code, the Claude Agent SDK, the Claude API, and MCP** — when to use a workflow vs. an autonomous agent, how to structure tools/MCP integrations, where Claude Code configuration belongs, how to produce reliable structured output, and how to manage long-running context without losing critical information.
-- 60 questions, 120 minutes, multiple choice across four/five scenario-based sections.
-- Scaled score out of 1000; passing threshold is 720.
-- Valid for 12 months; costs $125 USD; delivered via Pearson VUE.
+- 60 items, 120 minutes — **multiple-choice and multiple-response**, built on four scenarios drawn from a published pool of six.
+- Scaled score on a 100–1000 range; passing threshold is 720.
+- Valid for 12 months; costs $125 USD; delivered via Pearson VUE (OnVUE online or test centre).
 - Currently only available to employees of Anthropic Partner organizations.
 
 ## Domains
@@ -55,6 +62,8 @@ This is a study hub for the **Claude Certified Architect – Foundations** exam 
 
 ## Sources
 
+- [Claude Certified Architect – Foundations Exam Guide v1.1, November 2026 (official PDF, Anthropic Partner Academy)](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf)
+- [Claude Certification Program — Pearson VUE (December 7, 2026 update notice)](https://www.pearsonvue.com/us/en/anthropic.html)
 - [Claude Certified Architect – Foundations Certification (Anthropic/Skilljar)](https://anthropic.skilljar.com/claude-certified-architect-foundations-certification/444989)
 - [Claude Certified Architect (CCAR-F) Exam Guide 2026 — FlashGenius](https://flashgenius.net/blog-article/a-guide-to-the-claude-certified-architect-foundations-certification)
 - [Claude Certification Guide — Free Mock Exams & Study Guides](https://claudecertificationguide.com/learn)
