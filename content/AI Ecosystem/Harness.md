@@ -66,7 +66,7 @@ Agent definitions are **part of the harness configuration**. The harness reads t
 
 **Hooks are shell commands** that the harness executes in response to specific events, outside the model's control.
 
-- Configured in `settings.json` (project or user level)
+- Configured in `settings.json` (project or user level) — see [[Claude Code settings.json]]
 - Triggered by events like: a tool call is about to run, a tool call just finished, a notification fires, the session starts
 - Run as regular shell processes — they can log, validate, transform, block, or notify
 - The model does not invoke hooks — the harness does, automatically, based on its event system

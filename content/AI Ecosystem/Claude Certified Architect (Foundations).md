@@ -44,6 +44,12 @@ This is a study hub for the **Claude Certified Architect – Foundations** exam 
 - [[Attention Dilution]] — too many items in one pass → uneven depth; per-item passes + integration pass, why bigger model/context/prompt isn't the fix
 - [[Explore Subagent]] — Claude Code's built-in read-only search subagent, and the general subagent/Task-tool vocabulary
 
+### Domain 2 — Claude Code Configuration & Workflows
+
+- [[Claude Code settings.json]] — scopes (managed / local / shared project / user), precedence and list merging, permissions deny → ask → allow, hooks, settings vs `CLAUDE.md` vs `.mcp.json`
+- [[Claude Code CLI Flags (Headless & CI)]] — `-p`, `--output-format json` + `--json-schema`, tool flags, `--bare`; CI review isolation, incremental review, Batch API; `--resume` / `--continue` / `--fork-session`; plan mode
+- [[Custom Slash Commands and Skills]] — built-ins (`/memory` vs `/context`, `/compact`, `/plan`); skill/command locations and scopes; frontmatter (`context: fork`, `allowed-tools`, `argument-hint`) with guide-vs-docs differences; `$ARGUMENTS`
+
 ### Domain 3 — Prompt Engineering & Structured Output
 
 - [[Few-Shot Prompting]] — first-choice fix for inconsistent output; 2–4 examples with reasoning; what examples don't fix; placement
