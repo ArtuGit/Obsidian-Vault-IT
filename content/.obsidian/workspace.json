@@ -22,6 +22,34 @@
             }
           },
           {
+            "id": "cbd594670da358c8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AI Ecosystem/Claude Certified Architect (Foundations).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Claude Certified Architect (Foundations)"
+            }
+          },
+          {
+            "id": "526a3242916f3c3f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AI Ecosystem/Custom Slash Commands and Skills.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Custom Slash Commands and Skills"
+            }
+          },
+          {
             "id": "6d1f42debb109138",
             "type": "leaf",
             "state": {
@@ -47,6 +75,48 @@
               },
               "icon": "lucide-file",
               "title": "Claude Certified Architect (Foundations)"
+            }
+          },
+          {
+            "id": "55f892059d3f7f1d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AI Ecosystem/Anthropic Exams.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Anthropic Exams"
+            }
+          },
+          {
+            "id": "d9136bdeb7811d7d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AI Ecosystem/Claude Certified Architect (Foundations).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Claude Certified Architect (Foundations)"
+            }
+          },
+          {
+            "id": "ce7a49e688103551",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AI Ecosystem/Stratified Random Sampling.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Stratified Random Sampling"
             }
           },
           {
@@ -300,10 +370,10 @@
             "id": "f7a4b2b9474e8640",
             "type": "leaf",
             "state": {
-              "type": "graph-analysis",
+              "type": "empty",
               "state": {},
-              "icon": "GA-ICON",
-              "title": "Graph Analysis"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           },
           {
@@ -315,9 +385,19 @@
               "icon": "GA-ICON",
               "title": "Graph Analysis"
             }
+          },
+          {
+            "id": "3ebd5df800549503",
+            "type": "leaf",
+            "state": {
+              "type": "graph-analysis",
+              "state": {},
+              "icon": "GA-ICON",
+              "title": "Graph Analysis"
+            }
           }
         ],
-        "currentTab": 15
+        "currentTab": 16
       }
     ],
     "direction": "horizontal",
@@ -340,15 +420,20 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "64bf1b59629eeb7c",
+  "active": "526a3242916f3c3f",
   "lastOpenFiles": [
+    "AI Ecosystem/Claude Certified Architect (Foundations).md",
+    "AI Ecosystem/Claude Code CLI Flags (Headless & CI).md",
+    "AI Ecosystem/Stratified Random Sampling.md",
+    "AI Ecosystem/Custom Slash Commands and Skills.md",
+    "AI Ecosystem/Anthropic Exams.md",
+    "AI Ecosystem/Attention Dilution.md",
+    "AI Ecosystem/Claude Code settings.json.md",
     "AI Ecosystem/AI LLM Vocabulary & Abbreviations Reference.md",
     "AI Ecosystem/AI Agents.md",
     "AI Ecosystem/Harness.md",
     "AI Ecosystem/About AI Agents.md",
     "AI Ecosystem/tool_choice.md",
-    "AI Ecosystem/Claude Certified Architect (Foundations).md",
-    "AI Ecosystem/Anthropic Exams.md",
     "AI Ecosystem/Providers.md",
     "AI Ecosystem/AI Ecosystem.md",
     "AI Ecosystem/Exam Stimulus.md",
@@ -363,11 +448,6 @@
     "AI Ecosystem/Confidence Calibration.md",
     "Architecture/Code Complexity.md",
     "Architecture/Dependency Injection Pattern.md",
-    "Back End - Front End/Front End Check List for Seniors (2025).md",
-    "Node.js/Event Loop.md",
-    "Node.js/CommonJS vs ES Modules.md",
-    "Node.js/Node.js.md",
-    "Node.js/Modules.md",
     "AI Ecosystem/Untitled",
     "Untitled.base",
     "Untitled.canvas",
