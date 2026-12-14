@@ -56,6 +56,10 @@ This is a study hub for the **Claude Certified Architect – Foundations** exam 
 - [[detected_pattern Fields]] — structured fields for validation/retry feedback loops; fixable vs. unfixable retry scenarios
 - [[tool_choice]] — `auto` / `any` / forced `tool` / `none`; `any` for guaranteed structured output with unknown document type; real-API restrictions to re-check after 7 Dec
 
+### Domain 4 — Tool Design & MCP Integration
+
+- [[Claude Code Built-in Tools]] — Read / Write / Edit / Bash / Grep / Glob (official Task 2.5, AI Cert Guides 2.5): Grep vs Glob, Edit-first with Read + Write fallback, incremental exploration; exam-vs-current-docs differences
+
 ### Domain 5 — Context Management & Reliability
 
 - [[Confidence Score]] — the raw, uncalibrated number a model reports

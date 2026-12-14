@@ -27,6 +27,7 @@ Subagents run in an isolated context window. Delegating a search-heavy task to E
 ## Related
 
 - [[Model-Driven Decision-Making]]
+- [[Claude Code Built-in Tools]] — the Read / Grep / Glob tools Explore is scoped to
 - [[Claude Certified Architect (Foundations)]]
 
 ## Sources
